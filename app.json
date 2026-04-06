@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Squint",
+    "slug": "squint",
+    "scheme": "squint",
+    "version": "0.1.0",
+    "newArchEnabled": false,
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "location"
+        ],
+        "NSLocationWhenInUseUsageDescription": "Squint uses your location to track how close you are to your dropoff point.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Squint needs background location access so it can wake you up near your destination."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ],
+      "package": "com.squint.app"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Squint to keep watching your route and alert you when your stop is near.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isIosBackgroundLocationEnabled": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#F26A1B"
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
